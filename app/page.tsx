@@ -1,101 +1,108 @@
-import Image from "next/image";
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <main style={{ backgroundColor: '#1A0D13', minHeight: '100vh', fontFamily: 'system-ui, sans-serif' }}>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Nav */}
+      <nav style={{ padding: '20px 40px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid rgba(200,68,106,0.2)' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div style={{ width: 36, height: 36, borderRadius: '50%', backgroundColor: '#C8446A', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <span style={{ color: '#fff', fontWeight: 'bold', fontSize: 18 }}>S</span>
+          </div>
+          <span style={{ color: '#fff', fontWeight: 'bold', fontSize: 20 }}>Sakhi AI</span>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        <div style={{ display: 'flex', gap: 24, alignItems: 'center' }}>
+          <Link href="/privacy" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: 14 }}>Privacy Policy</Link>
+          <Link href="/terms" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: 14 }}>Terms</Link>
+          <Link href="/contact" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: 14 }}>Contact</Link>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <section style={{ textAlign: 'center', padding: '80px 24px 60px' }}>
+        <div style={{ display: 'inline-block', backgroundColor: 'rgba(200,68,106,0.15)', border: '1px solid rgba(200,68,106,0.3)', borderRadius: 20, padding: '6px 16px', marginBottom: 24 }}>
+          <span style={{ color: '#C8446A', fontSize: 13, fontWeight: 600 }}>Made in India · DPIIT Recognised Startup</span>
+        </div>
+        <h1 style={{ color: '#fff', fontSize: 52, fontWeight: 800, lineHeight: 1.1, maxWidth: 700, margin: '0 auto 20px' }}>
+          India's First AI Period Tracker with SMS Alerts
+        </h1>
+        <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 18, lineHeight: 1.7, maxWidth: 560, margin: '0 auto 40px' }}>
+          Sakhi AI predicts your period 72 hours in advance and sends alerts via Push + SMS — even on 2G. Works for every Indian woman.
+        </p>
+        <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
+          <a href="https://play.google.com/store/apps/details?id=com.sakhiai.app"
+            style={{ backgroundColor: '#C8446A', color: '#fff', padding: '16px 32px', borderRadius: 14, textDecoration: 'none', fontWeight: 700, fontSize: 16 }}>
+            Download on Play Store
+          </a>
+          <Link href="/contact"
+            style={{ backgroundColor: 'rgba(255,255,255,0.08)', color: '#fff', padding: '16px 32px', borderRadius: 14, textDecoration: 'none', fontWeight: 600, fontSize: 16, border: '1px solid rgba(255,255,255,0.15)' }}>
+            Contact Us
+          </Link>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section style={{ padding: '60px 24px', maxWidth: 1000, margin: '0 auto' }}>
+        <h2 style={{ color: '#fff', fontSize: 32, fontWeight: 700, textAlign: 'center', marginBottom: 48 }}>Why Sakhi AI?</h2>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
+          {[
+            { emoji: '🤖', title: 'LSTM AI Predictions', desc: 'Our AI learns your unique cycle pattern and gets more accurate every month. Up to 92% confidence after 4 cycles.' },
+            { emoji: '📱', title: '72hr Advance Warning', desc: 'Get alerts 72 hours, 24 hours, and 2 hours before your period. Never get caught unprepared again.' },
+            { emoji: '📡', title: 'Works on 2G + SMS', desc: 'Push notifications AND SMS backup. Works even without internet — for every Indian woman in every corner of India.' },
+            { emoji: '🔒', title: 'Complete Privacy', desc: 'Only start and end time stored. No symptoms, no mood, no location. Your data stays in India (Mumbai servers).' },
+            { emoji: '🌐', title: '5 Indian Languages', desc: 'English, Hindi, Tamil, Telugu, Bengali. Alerts delivered in your language.' },
+            { emoji: '💰', title: 'Rs.29/month Only', desc: 'Premium features at Indian prices. 10x cheaper than global apps. Free tier available forever.' },
+          ].map((f, i) => (
+            <div key={i} style={{ backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: 16, padding: 24, border: '1px solid rgba(255,255,255,0.08)' }}>
+              <div style={{ fontSize: 32, marginBottom: 12 }}>{f.emoji}</div>
+              <h3 style={{ color: '#fff', fontSize: 17, fontWeight: 600, marginBottom: 8 }}>{f.title}</h3>
+              <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: 14, lineHeight: 1.6, margin: 0 }}>{f.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section style={{ padding: '60px 24px', maxWidth: 700, margin: '0 auto', textAlign: 'center' }}>
+        <h2 style={{ color: '#fff', fontSize: 32, fontWeight: 700, marginBottom: 12 }}>Simple Pricing</h2>
+        <p style={{ color: 'rgba(255,255,255,0.5)', marginBottom: 40 }}>Start free. Upgrade when you need more.</p>
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+          <div style={{ backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: 20, padding: 28, border: '1px solid rgba(255,255,255,0.1)' }}>
+            <p style={{ color: 'rgba(255,255,255,0.4)', fontSize: 12, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 8 }}>Free</p>
+            <p style={{ color: '#fff', fontSize: 36, fontWeight: 800, marginBottom: 4 }}>Rs.0</p>
+            <p style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, marginBottom: 20 }}>Forever free</p>
+            {['AI period prediction', 'Push notifications', 'Cycle history', 'Pad Radar', 'First Blood guide'].map((item, i) => (
+              <p key={i} style={{ color: 'rgba(255,255,255,0.6)', fontSize: 13, margin: '6px 0', textAlign: 'left' }}>✓ {item}</p>
+            ))}
+          </div>
+          <div style={{ backgroundColor: 'rgba(200,68,106,0.15)', borderRadius: 20, padding: 28, border: '2px solid #C8446A' }}>
+            <p style={{ color: '#C8446A', fontSize: 12, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 8 }}>Pro</p>
+            <p style={{ color: '#fff', fontSize: 36, fontWeight: 800, marginBottom: 4 }}>Rs.29</p>
+            <p style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, marginBottom: 20 }}>per month</p>
+            {['Everything in Free', 'SMS backup alerts', 'Pain Clock', 'Stain Shield', 'Silent SOS'].map((item, i) => (
+              <p key={i} style={{ color: 'rgba(255,255,255,0.8)', fontSize: 13, margin: '6px 0', textAlign: 'left' }}>✓ {item}</p>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer style={{ borderTop: '1px solid rgba(255,255,255,0.08)', padding: '32px 24px', textAlign: 'center' }}>
+        <p style={{ color: 'rgba(255,255,255,0.3)', fontSize: 13, marginBottom: 12 }}>
+          VortexBiome Pvt Ltd · CIN: U39000ML2025PTC014211 · DPIIT: DIPP244683
+        </p>
+        <p style={{ color: 'rgba(255,255,255,0.3)', fontSize: 13, marginBottom: 16 }}>
+          Mawlai Phudmuri, Shillong, Meghalaya 793008 · support@sakhiai.in
+        </p>
+        <div style={{ display: 'flex', gap: 20, justifyContent: 'center' }}>
+          <Link href="/privacy" style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, textDecoration: 'none' }}>Privacy Policy</Link>
+          <Link href="/terms" style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, textDecoration: 'none' }}>Terms of Service</Link>
+          <Link href="/contact" style={{ color: 'rgba(255,255,255,0.4)', fontSize: 13, textDecoration: 'none' }}>Contact</Link>
+        </div>
+        <p style={{ color: 'rgba(255,255,255,0.2)', fontSize: 12, marginTop: 16 }}>© 2026 VortexBiome Pvt Ltd. All rights reserved.</p>
       </footer>
-    </div>
+
+    </main>
   );
 }
