@@ -27,6 +27,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
+  verification: {
+    google: "3333cf77edafdc90",
+  },
 };
 
 export default function RootLayout({
