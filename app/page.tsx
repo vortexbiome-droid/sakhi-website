@@ -1,8 +1,11 @@
 import Link from 'next/link';
+import ReferralBanner from './ReferralBanner';
 
 export default function Home() {
   return (
     <main style={{ backgroundColor: '#1A0D13', minHeight: '100vh', fontFamily: 'system-ui, sans-serif' }}>
+
+      <ReferralBanner />
 
       {/* Nav */}
       <nav style={{ padding: '20px 40px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid rgba(200,68,106,0.2)' }}>
@@ -32,7 +35,13 @@ export default function Home() {
         </p>
         <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
           <a href="https://play.google.com/store/apps/details?id=com.sakhiai.app"
-            style={{ backgroundColor: '#C8446A', color: '#fff', padding: '16px 32px', borderRadius: 14, textDecoration: 'none', fontWeight: 700, fontSize: 16 }}>
+            style={{ backgroundColor: '#C8446A', color: '#fff', padding: '16px 32px', borderRadius: 14, textDecoration: 'none', fontWeight: 700, fontSize: 16, display: 'inline-flex', alignItems: 'center', gap: 10 }}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3.6 2.4c-.4.3-.6.8-.6 1.4v16.4c0 .6.2 1.1.6 1.4l.1.1L13 12.5v-.1L3.7 2.3l-.1.1z" fill="#fff" />
+              <path d="M16.2 15.7l-3.2-3.2v-.1l3.2-3.2 3.7 2.1c1 .6 1 1.5 0 2.1l-3.7 2.1z" fill="#fff" fillOpacity=".8" />
+              <path d="M16.2 15.7l-3.2-3.3-9.4 9.5c.4.4 1 .4 1.7.1l10.9-6.3z" fill="#fff" fillOpacity=".9" />
+              <path d="M16.2 8.3L5.3 2c-.7-.4-1.3-.3-1.7.1l9.4 9.4 3.2-3.2z" fill="#fff" fillOpacity=".9" />
+            </svg>
             Download on Play Store
           </a>
           <Link href="/contact"
