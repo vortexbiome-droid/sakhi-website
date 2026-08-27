@@ -58,24 +58,20 @@ export default function Home() {
       <section style={{ padding: '40px 24px 60px', maxWidth: 1100, margin: '0 auto' }}>
         <h2 style={{ color: '#fff', fontSize: 32, fontWeight: 700, textAlign: 'center', marginBottom: 12 }}>See Sakhi AI in Action</h2>
         <p style={{ color: 'rgba(255,255,255,0.5)', textAlign: 'center', marginBottom: 44, fontSize: 15 }}>A closer look at what's inside the app</p>
-        <div style={{ display: 'flex', gap: 20, overflowX: 'auto', paddingBottom: 12 }}>
+        <div style={{ display: 'flex', gap: 32, overflowX: 'auto', paddingBottom: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
           {[
-            { emoji: '🏠', title: 'Home Screen', gradient: 'linear-gradient(160deg, #2A1520 0%, #C8446A 130%)' },
-            { emoji: '🗓️', title: 'Period Prediction', gradient: 'linear-gradient(160deg, #2A1520 0%, #E8608A 130%)' },
-            { emoji: '🕐', title: 'Pain Clock', gradient: 'linear-gradient(160deg, #2A1520 0%, #8A4FC8 130%)' },
-            { emoji: '🆘', title: 'Silent SOS', gradient: 'linear-gradient(160deg, #2A1520 0%, #D6394A 130%)' },
-            { emoji: '🩸', title: 'Stain Shield', gradient: 'linear-gradient(160deg, #2A1520 0%, #B8305C 130%)' },
-            { emoji: '🌱', title: 'First Blood Mode', gradient: 'linear-gradient(160deg, #2A1520 0%, #4FA87A 130%)' },
+            { src: '/screenshots/1_home.png', title: 'Home Dashboard' },
+            { src: '/screenshots/2_onboarding.png', title: 'Easy Onboarding' },
+            { src: '/screenshots/3_upgrade.png', title: 'Sakhi Pro' },
           ].map((s, i) => (
-            <div key={i} style={{ flex: '0 0 180px', scrollSnapAlign: 'start' }}>
+            <div key={i} style={{ flex: '0 0 220px', textAlign: 'center' }}>
               <div style={{
-                width: 180, height: 380, borderRadius: 28, background: s.gradient,
-                border: '1px solid rgba(255,255,255,0.15)', display: 'flex', flexDirection: 'column',
-                alignItems: 'center', justifyContent: 'center', gap: 16, boxShadow: '0 20px 40px rgba(0,0,0,0.35)',
+                width: 220, borderRadius: 36, border: '8px solid #2A1520', backgroundColor: '#000',
+                boxShadow: '0 24px 50px rgba(0,0,0,0.45)', overflow: 'hidden',
               }}>
-                <span style={{ fontSize: 48 }}>{s.emoji}</span>
-                <span style={{ color: '#fff', fontWeight: 700, fontSize: 15, textAlign: 'center', padding: '0 16px' }}>{s.title}</span>
+                <img src={s.src} alt={`Sakhi AI — ${s.title}`} style={{ width: '100%', display: 'block' }} />
               </div>
+              <p style={{ color: 'rgba(255,255,255,0.6)', fontWeight: 600, fontSize: 14, marginTop: 16 }}>{s.title}</p>
             </div>
           ))}
         </div>
